@@ -16,20 +16,108 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Countdown Posts That Update Themselves in Discord",
-  "description": "Build Discord countdown posts with the R timestamp style so one announcement stays accurate for giveaways, raids, streams, and movie nights.",
-  "author": {
-    "@type": "Organization",
-    "name": "Countdown in Chat"
-  },
-  "datePublished": "2026-12-14",
-  "mainEntityOfPage": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/#website",
+      "name": "Countdown in Chat",
+      "url": "https://musesaddam.github.io/countdown-in-chat/",
+      "description": "Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#webpage",
+      "url": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html",
+      "name": "Countdown Posts That Update Themselves in Discord | Countdown in Chat",
+      "description": "Build Discord countdown posts with the R timestamp style so one announcement stays accurate for giveaways, raids, streams, and movie nights.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://musesaddam.github.io/countdown-in-chat/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countdown Posts That Update Themselves in Discord",
+          "item": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Countdown Posts That Update Themselves in Discord",
+      "description": "Build Discord countdown posts with the R timestamp style so one announcement stays accurate for giveaways, raids, streams, and movie nights.",
+      "author": {
+        "@type": "Organization",
+        "name": "Countdown in Chat"
+      },
+      "datePublished": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#webpage"
+      },
+      "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#article",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Countdown in Chat",
+        "url": "https://musesaddam.github.io/countdown-in-chat/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to edit a countdown post as the event gets closer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The R style renders the gap at the moment each person reads the message, so one pinned post moves from in 4 days to in 5 hours on its own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should the countdown sit inside an announcement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put it early, ideally in the first line. Mobile previews cut long posts short, and the time left is usually the detail members opened the message to find."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I delete a countdown post after the event ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. The phrase flips to wording such as ended 2 days ago, which gives latecomers a clear record and proves the schedule was posted in public."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/countdown-posts-that-update-themselves.html#webpage"
+      }
+    }
+  ]
 }
 </script>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="index.html">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="https://musesaddam.github.io/countdown-in-chat/">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="https://musesaddam.github.io/countdown-in-chat/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
 <main><div class="wrap">
 
 <span class="pill">Countdowns</span><span class="pill">Announcements</span>
@@ -60,9 +148,14 @@ Vote for the second film with the poll below</code></pre>
 </ul>
 <p>One caution: relative phrases round to a sensible unit, so a start 50 minutes away will not read as a stopwatch. That is normally a feature. For a hard cutoff where minutes matter, add a fixed time too, and read <a href="how-discord-rounds-relative-time.html">how Discord rounds relative time</a> before you rely on the phrase alone.</p>
 <h2>Write it once, trust it all week</h2>
-<p>Community managers burn hours reposting times. A self updating countdown hands those hours back. Draft the post, drop in the R style, pin it, and go run the event instead of narrating the clock. The <a href="index.html">Countdown in Chat homepage</a> collects more patterns like this one, from deadline posts to recap lines that age well.</p>
+<p>Community managers burn hours reposting times. A self updating countdown hands those hours back. Draft the post, drop in the R style, pin it, and go run the event instead of narrating the clock. The <a href="https://musesaddam.github.io/countdown-in-chat/">Countdown in Chat homepage</a> collects more patterns like this one, from deadline posts to recap lines that age well.</p>
 <p>If you want the official word on message formatting, Discord keeps its own guide to <a href="https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline">markdown and chat formatting in Discord</a>, which covers the text tricks that sit happily alongside timestamps.</p>
 
+<section><h2>Frequently asked questions</h2>
+<h3>Do I need to edit a countdown post as the event gets closer?</h3><p>No. The R style renders the gap at the moment each person reads the message, so one pinned post moves from in 4 days to in 5 hours on its own.</p>
+<h3>Where should the countdown sit inside an announcement?</h3><p>Put it early, ideally in the first line. Mobile previews cut long posts short, and the time left is usually the detail members opened the message to find.</p>
+<h3>Should I delete a countdown post after the event ends?</h3><p>Usually not. The phrase flips to wording such as ended 2 days ago, which gives latecomers a clear record and proves the schedule was posted in public.</p>
+</section>
 </div></main>
 <footer><div class="wrap"><p>Countdown in Chat. Practical notes on relative time, countdown posts, and deadlines that read clearly in every timezone.</p><p><a href="about.html">About this site</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer>
 </body>

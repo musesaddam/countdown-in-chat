@@ -16,20 +16,108 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "How Discord Rounds Relative Time (Seconds, Minutes, Days, Months)",
-  "description": "How Discord relative timestamps round seconds, minutes, hours, days, and months, and when rounding means you should add a fixed time.",
-  "author": {
-    "@type": "Organization",
-    "name": "Countdown in Chat"
-  },
-  "datePublished": "2026-12-14",
-  "mainEntityOfPage": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/#website",
+      "name": "Countdown in Chat",
+      "url": "https://musesaddam.github.io/countdown-in-chat/",
+      "description": "Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#webpage",
+      "url": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html",
+      "name": "How Discord Rounds Relative Time (Seconds, Minutes, Days, Months) | Countdown in Chat",
+      "description": "How Discord relative timestamps round seconds, minutes, hours, days, and months, and when rounding means you should add a fixed time.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://musesaddam.github.io/countdown-in-chat/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How Discord Rounds Relative Time (Seconds, Minutes, Days, Months)",
+          "item": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "How Discord Rounds Relative Time (Seconds, Minutes, Days, Months)",
+      "description": "How Discord relative timestamps round seconds, minutes, hours, days, and months, and when rounding means you should add a fixed time.",
+      "author": {
+        "@type": "Organization",
+        "name": "Countdown in Chat"
+      },
+      "datePublished": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#webpage"
+      },
+      "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#article",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Countdown in Chat",
+        "url": "https://musesaddam.github.io/countdown-in-chat/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Discord relative time work like a live stopwatch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Discord rounds the gap to one friendly unit, such as minutes, hours, or days. The phrase is a clear signpost, not a ticking clock with exact seconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can in 2 days still leave members unsure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A rounded day count does not say whether the moment falls on Friday evening or Saturday morning. Add a fixed date and time when people must plan around work or school."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is rounding risky near a deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the final hour of a strict cutoff, a rounded phrase can feel longer than the real gap. Add the exact fixed closing time so nobody relies on the phrase alone."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/how-discord-rounds-relative-time.html#webpage"
+      }
+    }
+  ]
 }
 </script>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="index.html">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="https://musesaddam.github.io/countdown-in-chat/">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="https://musesaddam.github.io/countdown-in-chat/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
 <main><div class="wrap">
 
 <span class="pill">Rounding</span><span class="pill">R style</span>
@@ -56,9 +144,14 @@
 <li>Give buffers in words: "be ready 15 minutes before <code>&lt;t:1767225600:R&gt;</code>" absorbs the rounding fuzz.</li>
 <li>Never quote a relative phrase as proof of an exact moment in a dispute. Quote the fixed style instead.</li>
 </ul>
-<p>Used with those habits, rounding stops being a trap and becomes the feature it was designed to be: human phrasing that keeps a channel moving. The <a href="relative-timestamps-explained.html">relative timestamps explainer</a> covers the syntax if you want the full picture, and the <a href="index.html">Countdown in Chat homepage</a> gathers the rest of our countdown patterns.</p>
+<p>Used with those habits, rounding stops being a trap and becomes the feature it was designed to be: human phrasing that keeps a channel moving. The <a href="relative-timestamps-explained.html">relative timestamps explainer</a> covers the syntax if you want the full picture, and the <a href="https://musesaddam.github.io/countdown-in-chat/">Countdown in Chat homepage</a> gathers the rest of our countdown patterns.</p>
 <p>For the deeper background on counting seconds from an epoch, the <a href="https://en.wikipedia.org/wiki/Unix_time">Wikipedia article on Unix time</a> explains the number that every one of these phrases is calculated from.</p>
 
+<section><h2>Frequently asked questions</h2>
+<h3>Does Discord relative time work like a live stopwatch?</h3><p>No. Discord rounds the gap to one friendly unit, such as minutes, hours, or days. The phrase is a clear signpost, not a ticking clock with exact seconds.</p>
+<h3>Why can in 2 days still leave members unsure?</h3><p>A rounded day count does not say whether the moment falls on Friday evening or Saturday morning. Add a fixed date and time when people must plan around work or school.</p>
+<h3>When is rounding risky near a deadline?</h3><p>In the final hour of a strict cutoff, a rounded phrase can feel longer than the real gap. Add the exact fixed closing time so nobody relies on the phrase alone.</p>
+</section>
 </div></main>
 <footer><div class="wrap"><p>Countdown in Chat. Practical notes on relative time, countdown posts, and deadlines that read clearly in every timezone.</p><p><a href="about.html">About this site</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer>
 </body>
