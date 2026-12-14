@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relative vs Fixed Times in Discord: Which One Should You Post? | Countdown in Chat</title>
+<meta name="description" content="Relative or fixed Discord timestamps? A practical guide to picking the R style or a full date and time for events, deadlines, and recaps.">
+<link rel="canonical" href="https://musesaddam.github.io/countdown-in-chat/relative-vs-fixed-discord-times.html">
+<meta property="og:title" content="Relative vs Fixed Times in Discord: Which One Should You Post? | Countdown in Chat">
+<meta property="og:description" content="Relative or fixed Discord timestamps? A practical guide to picking the R style or a full date and time for events, deadlines, and recaps.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://musesaddam.github.io/countdown-in-chat/relative-vs-fixed-discord-times.html">
+<meta property="og:site_name" content="Countdown in Chat">
+
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Relative vs Fixed Times in Discord: Which One Should You Post?",
+  "description": "Relative or fixed Discord timestamps? A practical guide to picking the R style or a full date and time for events, deadlines, and recaps.",
+  "author": {
+    "@type": "Organization",
+    "name": "Countdown in Chat"
+  },
+  "datePublished": "2026-12-14",
+  "mainEntityOfPage": "https://musesaddam.github.io/countdown-in-chat/relative-vs-fixed-discord-times.html"
+}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main><div class="wrap">
+
+<span class="pill">R vs F</span><span class="pill">Decision guide</span>
+<h1>Relative vs Fixed Times in Discord: Which One Should You Post?</h1>
+<p class="lead">Post "in 3 hours" or post the full date? Both are one letter apart in Discord, and picking wrong is how half your server shows up on the wrong day. Here is the call, scenario by scenario.</p>
+<p>Every Discord timestamp follows <code>&lt;t:UNIX:STYLE&gt;</code>. The number is Unix time, seconds since 1 January 1970 UTC. The letter chooses the display. Relative time is <code>R</code>, as in <code>&lt;t:1767225600:R&gt;</code>, which renders as "in 3 hours" or "2 days ago" and updates as time passes. Fixed styles show a clock or calendar reading instead: <code>t</code> short time, <code>T</code> long time, <code>d</code> short date, <code>D</code> long date, <code>f</code> short date and time, and <code>F</code> long date and time.</p>
+<p>Both kinds render in each reader timezone and language. The difference is the question they answer. Relative answers "how long until?" Fixed answers "when exactly, on my calendar?" Your post should match the question your members are actually asking.</p>
+<h2>Reach for relative time when the gap is the point</h2>
+<p>Starting soon is relative territory. A raid forming, a stream about to go live, a giveaway in its final hours, a movie night tonight. Members glance and decide: can I finish dinner first? That decision needs a gap, not a date. "First pull <code>&lt;t:1767225600:R&gt;</code>" settles it in one read.</p>
+<p>Recaps love relative time too. "We beat the boss <code>&lt;t:1735689600:R&gt;</code>" stays true forever, ageing from hours to days to months with no edits. A fixed date in a recap forces readers to do subtraction. A relative phrase does the subtraction for them, every time the message is opened.</p>
+<p>Deadlines inside a day or two also suit the R style, because the shrinking phrase builds urgency on its own. That is the whole trick behind <a href="giveaway-deadlines-with-relative-time.html">giveaway deadlines nobody can misread</a>: the remaining time is visible, shared, and impossible to argue with.</p>
+<h2>Reach for fixed time when people must plan</h2>
+<p>Anything that touches a calendar needs a fixed anchor. A tournament next Saturday, a server anniversary event, a maintenance window people plan work around. "In 9 days" does not tell anyone whether to keep Friday night or Saturday morning free. "Tournament day is <code>&lt;t:1767225600:F&gt;</code>" does, in each reader local time.</p>
+<p>Precision is the other fixed time win. Relative phrases round to a sensible unit, so they will not distinguish 4:00 from 4:20. Registration cutoffs, ticket drops, and anything with a hard minute hand deserve a fixed style, ideally <code>F</code> or <code>f</code> so the date rides along with the time. Our notes on <a href="how-discord-rounds-relative-time.html">how Discord rounds relative time</a> show where the phrase gets fuzzy.</p>
+<p>Records and rules also want fixed times. "Applications close <code>&lt;t:1767225600:F&gt;</code>" can be checked months later against a calendar. "Closed 3 months ago" is friendly but vague, and vague is bad in a dispute.</p>
+<h2>The pro move: post both</h2>
+<p>Most good announcement posts refuse to choose. One sentence carries both styles off the same Unix number: "Movie night is <code>&lt;t:1767225600:F&gt;</code>, which is <code>&lt;t:1767225600:R&gt;</code> from now." Planners get their calendar entry. Everyone else gets the gut check. It costs you one extra paste and saves a thread full of questions.</p>
+<p>Order matters a little. For events days away, lead with the fixed date, then the countdown. For events today, lead with the countdown, then the clock time as backup. Either way, the pair reads naturally and ages well. After the event, the same line tells latecomers it already happened, which is exactly the behaviour praised in <a href="countdown-posts-that-update-themselves.html">countdown posts that update themselves</a>.</p>
+<h2>Quick decision table</h2>
+<table><thead><tr><th>Situation</th><th>Post this</th><th>Why</th></tr></thead><tbody>
+<tr><td>Raid starts tonight</td><td><code>R</code></td><td>The gap decides attendance</td></tr>
+<tr><td>Tournament next week</td><td><code>F</code> plus <code>R</code></td><td>Calendar planning plus urgency</td></tr>
+<tr><td>Giveaway final hours</td><td><code>R</code></td><td>Shrinking deadline, shared by all</td></tr>
+<tr><td>Hard registration cutoff</td><td><code>F</code></td><td>Exact minute, on the record</td></tr>
+<tr><td>Boss kill recap</td><td><code>R</code></td><td>Ages gracefully, no edits</td></tr>
+<tr><td>Maintenance window</td><td><code>f</code> plus <code>R</code></td><td>Plan around it, then count down</td></tr>
+</tbody></table>
+<p>If you only remember one rule, make it this: the further away the moment, the more fixed your post should be. Inside a day, relative wins. Beyond a few days, anchor it. In between, post both and let readers pick the version their brain likes.</p>
+<h2>Make the call in five seconds</h2>
+<p>Ask what your members will do with the information. Act soon? Relative. Plan ahead? Fixed. Both? Both. That tiny pause before posting saves the timezone thread, the late arrivals, and the "wait, which day?" replies. More posting patterns wait on the <a href="index.html">Countdown in Chat homepage</a>, and the <a href="relative-timestamps-explained.html">relative timestamps explainer</a> is the place to start if the syntax is new.</p>
+<p>For an official reference point on exact timekeeping, the United States government runs <a href="https://www.time.gov/">time.gov, the official United States time service</a>, which is handy when a community argument about clocks needs a neutral referee.</p>
+
+</div></main>
+<footer><div class="wrap"><p>Countdown in Chat. Practical notes on relative time, countdown posts, and deadlines that read clearly in every timezone.</p><p><a href="about.html">About this site</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer>
+</body>
+</html>

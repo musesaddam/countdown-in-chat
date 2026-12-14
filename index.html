@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Countdown in Chat: Discord Relative Timestamps and Countdowns</title>
+<meta name="description" content="Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.">
+<link rel="canonical" href="https://musesaddam.github.io/countdown-in-chat/">
+<meta property="og:title" content="Countdown in Chat: Discord Relative Timestamps and Countdowns">
+<meta property="og:description" content="Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://musesaddam.github.io/countdown-in-chat/">
+<meta property="og:site_name" content="Countdown in Chat">
+<meta name="google-site-verification" content="AIoJ-VDIyu0MJ6j12Pf9-ejQH0FWiaNnf_ltpWmtdrY" />
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Countdown in Chat",
+  "url": "https://musesaddam.github.io/countdown-in-chat/"
+}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main><div class="wrap">
+
+<section class="hero">
+<span class="pill">Relative time</span><span class="pill">Countdowns</span><span class="pill">Discord</span>
+<h1>Countdowns that read themselves in chat</h1>
+<p class="lead">Nobody should need a timezone converter to join a movie night. Countdown in Chat is a small field guide to Discord relative timestamps: the phrases that say "in 3 hours" and keep saying the right thing as time passes.</p>
+<div class="countdown"><p class="muted">Raid starts</p><p class="big">in <span>3 hours</span></p><p>Post <code>&lt;t:1767225600:R&gt;</code> once. Discord renders the countdown for every reader, in their language and timezone, and updates it on its own.</p></div>
+<p>Here is the whole idea in one breath. A Discord timestamp is <code>&lt;t:UNIX:STYLE&gt;</code>, where the number counts seconds since 1 January 1970 UTC and the letter picks the format. Choose <code>R</code> and you get relative time: "in 45 minutes", "in 2 days", "3 hours ago". Choose a fixed style like <code>F</code> and you get the full date and time instead. Smart community managers use both, each where it shines.</p>
+<p>If you run events, giveaways, raids, or watch parties, this one habit kills the most common question in your announcements channel. Members stop asking whose timezone you meant, because a gap needs no conversion. When you need to build the timestamp itself, a <a href="https://dctimestampgen.com/">dc timestamp generator</a> turns a date you pick into the exact code you paste into chat, and then the relative phrase takes over from there.</p>
+<p>The five guides below go deep on the R style: how it reads, how countdown posts stay accurate without edits, how giveaway deadlines stay fair, when fixed times beat relative ones, and how rounding really behaves near a deadline. Short reads, real chat scenarios, copy paste examples in every post.</p>
+</section>
+<section aria-label="Articles">
+<h2>Start with these five</h2>
+<div class="rows">
+<article class="row"><div><span class="pill">Start here</span><h3><a href="relative-timestamps-explained.html">Relative Timestamps in Discord, Explained With Real Examples</a></h3><p>What Discord relative timestamps do, how the R style reads in chat, and copy paste examples for raids, giveaways, and movie nights.</p></div><span class="arrow" aria-hidden="true">→</span></article>
+<article class="row"><div><span class="pill">Countdown posts</span><h3><a href="countdown-posts-that-update-themselves.html">Countdown Posts That Update Themselves in Discord</a></h3><p>Build Discord countdown posts with the R timestamp style so one announcement stays accurate for giveaways, raids, streams, and movie nights.</p></div><span class="arrow" aria-hidden="true">→</span></article>
+<article class="row"><div><span class="pill">Giveaways</span><h3><a href="giveaway-deadlines-with-relative-time.html">Giveaway Deadlines Nobody Can Misread: Relative Time in Practice</a></h3><p>Use Discord relative timestamps for giveaway deadlines so every member sees the same time left, in their own timezone and language.</p></div><span class="arrow" aria-hidden="true">→</span></article>
+<article class="row"><div><span class="pill">Decision guide</span><h3><a href="relative-vs-fixed-discord-times.html">Relative vs Fixed Times in Discord: Which One Should You Post?</a></h3><p>Relative or fixed Discord timestamps? A practical guide to picking the R style or a full date and time for events, deadlines, and recaps.</p></div><span class="arrow" aria-hidden="true">→</span></article>
+<article class="row"><div><span class="pill">Rounding</span><h3><a href="how-discord-rounds-relative-time.html">How Discord Rounds Relative Time (Seconds, Minutes, Days, Months)</a></h3><p>How Discord relative timestamps round seconds, minutes, hours, days, and months, and when rounding means you should add a fixed time.</p></div><span class="arrow" aria-hidden="true">→</span></article>
+</div>
+</section>
+<section class="card">
+<h2>The one sentence version</h2>
+<p>Write the time the way members read it. "Starts <code>&lt;t:1767225600:R&gt;</code>" beats "starts 8pm EST" every time, and pairing it with <code>&lt;t:1767225600:F&gt;</code> covers the planners too. That is the entire playbook. The articles above just make you dangerous with it.</p>
+</section>
+
+</div></main>
+<footer><div class="wrap"><p>Countdown in Chat. Practical notes on relative time, countdown posts, and deadlines that read clearly in every timezone.</p><p><a href="about.html">About this site</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer>
+</body>
+</html>
