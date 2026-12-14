@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Countdown in Chat: Discord Relative Timestamps and Countdowns</title>
-<meta name="description" content="Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.">
+<title>Discord Timestamp Generator | Countdown in Chat</title>
+<meta name="description" content="Free Discord timestamp generator tool with copy-ready codes, format styles, and guides. Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.">
 <link rel="canonical" href="https://musesaddam.github.io/countdown-in-chat/">
-<meta property="og:title" content="Countdown in Chat: Discord Relative Timestamps and Countdowns">
-<meta property="og:description" content="Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.">
+<meta property="og:title" content="Discord Timestamp Generator | Countdown in Chat">
+<meta property="og:description" content="Free Discord timestamp generator tool with copy-ready codes, format styles, and guides. Discord relative timestamps explained for community managers. Countdown posts, giveaway deadlines, and R style examples that update themselves.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://musesaddam.github.io/countdown-in-chat/">
 <meta property="og:site_name" content="Countdown in Chat">
@@ -76,10 +76,62 @@
       "isPartOf": {
         "@id": "https://musesaddam.github.io/countdown-in-chat/#webpage"
       }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/#tool",
+      "name": "Discord Timestamp Generator by Countdown in Chat",
+      "url": "https://musesaddam.github.io/countdown-in-chat/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "image": "https://musesaddam.github.io/countdown-in-chat/tool.svg",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/countdown-in-chat/#website"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/#howto",
+      "name": "How to use this Discord timestamp generator",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Pick date and time",
+          "text": "Pick the date and time of your event, deadline, or announcement in the picker."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Choose display style",
+          "text": "Choose a display style such as F for full date and time or R for a relative countdown."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Copy and paste",
+          "text": "Copy the generated code and paste it into your Discord message so every member sees their local time."
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://musesaddam.github.io/countdown-in-chat/#tool-image",
+      "url": "https://musesaddam.github.io/countdown-in-chat/tool.svg",
+      "name": "Discord timestamp generator tool by Countdown in Chat",
+      "width": 1200,
+      "height": 630
     }
   ]
 }
 </script>
+<meta property="og:image" content="https://musesaddam.github.io/countdown-in-chat/tool.svg">
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="https://musesaddam.github.io/countdown-in-chat/">Countdown <span>in Chat</span></a><nav aria-label="Main"><a href="https://musesaddam.github.io/countdown-in-chat/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></header>
@@ -87,13 +139,38 @@
 
 <section class="hero">
 <span class="pill">Relative time</span><span class="pill">Countdowns</span><span class="pill">Discord</span>
-<h1>Countdowns that read themselves in chat</h1>
+<h1>Discord Timestamp Generator by Countdown in Chat</h1>
 <p class="lead">Nobody should need a timezone converter to join a movie night. Countdown in Chat is a small field guide to Discord relative timestamps: the phrases that say "in 3 hours" and keep saying the right thing as time passes.</p>
 <div class="countdown"><p class="muted">Raid starts</p><p class="big">in <span>3 hours</span></p><p>Post <code>&lt;t:1767225600:R&gt;</code> once. Discord renders the countdown for every reader, in their language and timezone, and updates it on its own.</p></div>
 <p>Here is the whole idea in one breath. A Discord timestamp is <code>&lt;t:UNIX:STYLE&gt;</code>, where the number counts seconds since 1 January 1970 UTC and the letter picks the format. Choose <code>R</code> and you get relative time: "in 45 minutes", "in 2 days", "3 hours ago". Choose a fixed style like <code>F</code> and you get the full date and time instead. Smart community managers use both, each where it shines.</p>
 <p>If you run events, giveaways, raids, or watch parties, this one habit kills the most common question in your announcements channel. Members stop asking whose timezone you meant, because a gap needs no conversion. When you need to build the timestamp itself, a <a href="https://dctimestampgen.com/">dc timestamp generator</a> turns a date you pick into the exact code you paste into chat, and then the relative phrase takes over from there.</p>
 <p>The five guides below go deep on the R style: how it reads, how countdown posts stay accurate without edits, how giveaway deadlines stay fair, when fixed times beat relative ones, and how rounding really behaves near a deadline. Short reads, real chat scenarios, copy paste examples in every post.</p>
 </section>
+<section id="ts-tool" aria-label="Discord timestamp generator tool" style="border:2px solid rgb(201,164,29);border-radius:16px;padding:20px;margin:24px 0">
+<h2>Discord Timestamp Generator Tool</h2>
+<img src="tool.svg" alt="Discord timestamp generator tool by Countdown in Chat" width="1200" height="630" style="max-width:100%;height:auto;border-radius:12px">
+<p>Choose your moment in the picker, select how Discord should display it, and copy the code straight into your message. The number inside is Unix time in seconds. Discord turns that single value into a local date and time for every reader, wherever they live.</p>
+<label for="ts-when"><strong>Date and time</strong></label><br>
+<input id="ts-when" type="datetime-local" style="padding:10px;margin:8px 0;max-width:100%">
+<br><label for="ts-style"><strong>Display style</strong></label><br>
+<select id="ts-style" style="padding:10px;margin:8px 0;max-width:100%">
+<option value="F">F - Full date and time</option><option value="f">f - Short date and time</option>
+<option value="R">R - Relative (in 2 hours)</option><option value="D">D - Long date</option>
+<option value="d">d - Short date</option><option value="T">T - Long time</option><option value="t">t - Short time</option>
+</select>
+<p><strong>Your Discord timestamp code:</strong></p>
+<input id="ts-out" type="text" readonly style="padding:12px;width:100%;box-sizing:border-box;font-family:monospace">
+<p>Preview in your timezone: <strong id="ts-preview"></strong></p>
+<button id="ts-copy" type="button" style="padding:12px 20px;border:0;border-radius:10px;background:rgb(201,164,29);color:#fff;cursor:pointer">Copy timestamp code</button>
+<span id="ts-copied" aria-live="polite"></span>
+<h3>How to use this Discord timestamp generator</h3>
+<ol>
+<li>Pick the date and time of your event, deadline, or announcement in the picker above.</li>
+<li>Choose a display style. Use F for a full date and time, or R for a relative countdown such as in 2 hours.</li>
+<li>Copy the generated code and paste it into your Discord message. Every member sees the moment in their own local timezone.</li>
+</ol>
+</section>
+
 <section aria-label="Articles">
 <h2>Start with these five</h2>
 <div class="rows">
@@ -121,6 +198,7 @@
 <p>Each guide above takes one part of the R style. The explainer shows how relative phrases read in real chat, the countdown guide covers announcements that stay accurate all week, and the giveaway guide handles deadlines and extensions. The decision guide helps you choose between relative and fixed times, and the rounding guide explains how Discord picks seconds, minutes, hours, days, and months.</p>
 </section>
 <section>
+<section><h2>Conclusion</h2><p>One copied code can end the timezone guessing for your whole server. Generate it here, paste it where members will see it, and add a relative style when a live countdown helps people plan around the moment.</p></section>
 <h2>Frequently asked questions</h2>
 <h3>Does a relative timestamp update without me editing the message?</h3>
 <p>Yes. The code stays the same, and Discord renders the phrase for the moment each person reads it, so in 2 days becomes in 5 hours as the event approaches.</p>
@@ -133,5 +211,12 @@
 </section>
 </div></main>
 <footer><div class="wrap"><p>Countdown in Chat. Practical notes on relative time, countdown posts, and deadlines that read clearly in every timezone.</p><p><a href="about.html">About this site</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p></div></footer>
+<script>
+(function(){var w=document.getElementById("ts-when"),s=document.getElementById("ts-style"),o=document.getElementById("ts-out"),p=document.getElementById("ts-preview"),c=document.getElementById("ts-copy"),m=document.getElementById("ts-copied");
+function pad(n){return String(n).padStart(2,"0")}var now=new Date();w.value=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate())+"T"+pad(now.getHours())+":"+pad(now.getMinutes());
+function upd(){var d=new Date(w.value);if(isNaN(d))return;var u=Math.floor(d.getTime()/1000);o.value="<t:"+u+":"+s.value+">";p.textContent=d.toLocaleString(undefined,{dateStyle:"full",timeStyle:"short"});}
+w.addEventListener("input",upd);s.addEventListener("change",upd);upd();
+c.addEventListener("click",function(){o.select();if(navigator.clipboard){navigator.clipboard.writeText(o.value).then(function(){m.textContent=" Copied.";});}else{document.execCommand("copy");m.textContent=" Copied.";}});})();
+</script>
 </body>
 </html>
